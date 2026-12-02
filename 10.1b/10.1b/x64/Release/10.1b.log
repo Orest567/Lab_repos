@@ -1,0 +1,111 @@
+﻿  Source.cpp
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(89,25): error C2146: syntax error: missing ')' before identifier 'choice'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(89,37): error C2146: syntax error: missing ';' before identifier 'choice'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(89,32): warning C4552: '<': result of expression not used
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(89,47): error C2059: syntax error: ')'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(90,24): error C2059: syntax error: ';'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(95,5): error C2059: syntax error: '}'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(95,7): error C2059: syntax error: 'while'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(95,28): error C2065: 'choice': undeclared identifier
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(95,14): error C7568: argument list missing after assumed function template 'choice'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,5): error C3927: '->': trailing return type is not allowed after a non-function declarator
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,8): error C3484: syntax error: expected '->' before the return type
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,9): error C3613: missing return type after '->' ('int' assumed)
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,9): error C2143: syntax error: missing ';' before ''symbol''
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,5): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,9): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,15): error C2440: 'initializing': cannot convert from 'initializer list' to 'int'
+      C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,15):
+      The initializer contains too many elements
+  
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(97,5): error C2059: syntax error: 'return'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(98,1): error C2059: syntax error: '}'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(98,1): error C2143: syntax error: missing ';' before '}'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(100,41): error C2143: syntax error: missing ';' before '{'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(100,41): error C2447: '{': missing function header (old-style formal list?)
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(119,5): error C2872: 'cin': ambiguous symbol
+      C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,5):
+      could be 'int cin'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\iostream(39,75):
+      or       'std::istream std::cin'
+  
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(123,9): error C2872: 'cin': ambiguous symbol
+      C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,5):
+      could be 'int cin'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\iostream(39,75):
+      or       'std::istream std::cin'
+  
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(123,13): warning C4552: '>>': result of expression not used
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(124,13): error C2872: 'cin': ambiguous symbol
+      C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,5):
+      could be 'int cin'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\iostream(39,75):
+      or       'std::istream std::cin'
+  
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(124,25): error C2146: syntax error: missing ')' before identifier 'student'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(124,45): error C2146: syntax error: missing ';' before identifier 'student'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(124,40): warning C4552: '<': result of expression not used
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(124,63): error C2059: syntax error: ')'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(125,13): error C2872: 'cin': ambiguous symbol
+      C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,5):
+      could be 'int cin'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\iostream(39,75):
+      or       'std::istream std::cin'
+  
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(125,24): error C2059: syntax error: ';'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(126,13): error C2872: 'cin': ambiguous symbol
+      C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,5):
+      could be 'int cin'
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\iostream(39,75):
+      or       'std::istream std::cin'
+  
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(130,5): error C2059: syntax error: '}'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(130,7): error C2059: syntax error: 'while'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(130,36): error C2065: 'student': undeclared identifier
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(130,22): error C7568: argument list missing after assumed function template 'course'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(131,5): error C3927: '->': trailing return type is not allowed after a non-function declarator
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(131,8): error C3484: syntax error: expected '->' before the return type
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(131,9): error C3613: missing return type after '->' ('int' assumed)
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(131,5): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(131,5): error C2086: 'int cin': redefinition
+      C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(96,5):
+      see declaration of 'cin'
+  
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(131,9): error C2146: syntax error: missing ';' before identifier 'ignore'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(133,5): error C3927: '->': trailing return type is not allowed after a non-function declarator
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(133,12): error C3484: syntax error: expected '->' before the return type
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(133,13): error C3613: missing return type after '->' ('int' assumed)
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(133,5): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(133,13): error C2146: syntax error: missing ';' before identifier 'specialty'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(134,5): error C3927: '->': trailing return type is not allowed after a non-function declarator
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(134,12): error C3484: syntax error: expected '->' before the return type
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(134,13): error C3613: missing return type after '->' ('int' assumed)
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(134,5): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(134,5): error C2086: 'int student': redefinition
+      C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(133,5):
+      see declaration of 'student'
+  
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(134,13): error C2146: syntax error: missing ';' before identifier 'physics'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(135,5): error C3927: '->': trailing return type is not allowed after a non-function declarator
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(135,12): error C3484: syntax error: expected '->' before the return type
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(135,13): error C3613: missing return type after '->' ('int' assumed)
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(135,5): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(135,5): error C2086: 'int student': redefinition
+      C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(133,5):
+      see declaration of 'student'
+  
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(135,13): error C2146: syntax error: missing ';' before identifier 'math'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(137,5): error C2059: syntax error: 'if'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(137,48): error C2143: syntax error: missing ';' before '{'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(137,48): error C2447: '{': missing function header (old-style formal list?)
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(140,5): error C2059: syntax error: 'else'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(140,48): error C2143: syntax error: missing ';' before '{'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(140,48): error C2447: '{': missing function header (old-style formal list?)
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(143,5): error C2059: syntax error: 'else'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(143,10): error C2143: syntax error: missing ';' before '{'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(143,10): error C2447: '{': missing function header (old-style formal list?)
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(146,1): error C2059: syntax error: '}'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(146,1): error C2143: syntax error: missing ';' before '}'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(148,51): error C2143: syntax error: missing ';' before '{'
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(148,51): error C2447: '{': missing function header (old-style formal list?)
+C:\Users\orest\source\repos\10.1b\10.1b\Source.cpp(272,5): error C3861: 'FillStudentArrayB': identifier not found
