@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\UnitTest1.obj",
+            "outputs": [
+                "Debug\\UnitTest1.cpp.obj.dt.module.json",
+                "Debug\\UnitTest1.cpp.obj.dt.d.json",
+                "Debug\\UnitTest1.pch"
+            ],
+            "requires": []
+        }
+    ]
+}
